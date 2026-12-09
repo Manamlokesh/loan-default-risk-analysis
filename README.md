@@ -1,38 +1,26 @@
 # Loan Default Risk Analysis
 
-Practice project on **synthetic data**, built with AI assistance. No employer or customer data.
+I made this to get more practice with SQL and pandas. The question I started with was simple: which loans are more likely to default?
 
-## Business question
-Which loan segments default most often?
+I didn't use any real bank data. The script creates 50,000 fake loans and I analyse those.
 
-## Tools
-Python, SQL (SQLite), pandas, Matplotlib
+## Running it
 
-## Run
-```bash
+```
 pip install -r requirements.txt
 python analysis.py
 ```
-The script creates loans.csv and chart.png and prints the result tables.
 
-## Results (50,000 synthetic loans)
-- Default rate rises from 4.4% (grade A) to 29.1% (grade E).
-- Small business loans default most often (18.4%).
-- Income under 40k: 13.2%. Income 90k+: 9.7%.
+You'll see three tables in the terminal, and you'll get `loans.csv` and `chart.png` in the same folder.
 
-## Daily workflow
-1. Pick one question or improvement.
-2. Write or change the code, with comments.
-3. Run it and check the numbers.
-4. Commit with a short, clear message.
-5. Add a line to the development log.
+## What I found
 
-## Development log
-- 2026-12-08: First version: data generator, SQL analysis, chart and documentation.
+The loan grade made the biggest difference. Only 4.4% of grade A loans defaulted, compared with 29.1% of grade E.
 
-## Next steps
-- Add default rate by debt-to-income band.
-- Build a Power BI dashboard.
+Small business loans were the riskiest type at 18.4%. Income mattered too: 13.2% of people earning under 40k defaulted, against 9.7% for 90k and above.
 
-## Limitations
-The findings reflect assumptions in the data generator, not real banking behaviour.
+One thing to keep in mind: I set the rules that generate the data, so these results reflect my assumptions, not how real borrowers behave.
+
+## What I want to add next
+
+I haven't looked at debt-to-income yet, so that's next. After that I'd like to build a Power BI dashboard for it.
